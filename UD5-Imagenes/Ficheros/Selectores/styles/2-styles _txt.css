@@ -118,22 +118,51 @@ form{
 
 /* para la leyenda el fielset contiguo a un h3 color de texto #cc0066 negrita*/
 
-
+h3+fieldset{
+    color: #cc0066;
+    font-weight: bold;
+}
 
 /* para todos los párrafos que estén fuera de los article se ponga de color rojo */
 
+body>p{
+    color: red;
+}
+
 /* Dar a todo lo que tenga la clase 'hello' un fondo blanco*/
 
+.hello{
+    background-color: white;
+}
+
 /* todos los textos de la clase personaje en cursiva y de color darkblue */
+
+.personaje{
+    font-style: italic;
+    color: darkblue;
+}
 
 /* Hacer que los <em>, que no tengan hermanos del mimos tipo, se pongan de 
    color de fondo darkmagenta
    color de letra blanco
    fuente 16px*/
 
+em:only-of-type{
+    background-color: darkmagenta;
+    color: white;
+}
+
 /* Dale al 2.° <p> dentro del 2.° <article> un borde blanco de 5px*/
 
+article:nth-of-type(2) p:nth-of-type(2){
+    border: 5px solid white;
+}
+
 /*Hacer que todas las casillas de verificación "marcadas" tengan un margen izquierdo de 50px*/
+
+input:checked{
+    margin-left: 50px;
+}
 
 /* para el botón submit del formulario 
    relleno de 10px
@@ -144,15 +173,57 @@ form{
     Botón centrado
 */
 
+input[type="submit"]{
+    padding: 10px;
+    background-color: #cc0066;
+    color: white;
+    font-size: 1.3rem;
+    border-radius: 10px;
+    align-self: center;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+}
+
 /* Poner los elementos <label> en MAYÚSCULAS sin cambiar el HTML */
+
+label{
+    text-transform: uppercase;
+}
 
 /*Hacer que el párrafo con id 'especial' purpura de tamaño 1.5rem*/
 
+p#especial{
+    color: purple;
+    font-size: 1.5rem;
+}
+
 /* para el párrafo con id 'especial' hacer que antes y despues de el se añada las comillas dobles (sin escribir las comillas ni tocar el html) en color púrpura, tamaño 1.8rem*/
+
+p#especial::before{
+    content: '"';
+}
+
+p#especial::after{
+    content: '"';
+}
 
 /* hacer que para la clase "hello" se ponga delante del párrafo el símbolo de exclamación que falta*/
 
+.hello::before{
+    content: "¡";
+}
 
 /*Hacer que el color del elemento <h1> cambie a color agua cuando se pasa el cursor por encima */
 
+h1:hover{
+    color: darkblue;
+}
+
 /*Hacer grises los elementos <a> que han sido visitados */
+
+a:visited{
+    color: gray;
+}
