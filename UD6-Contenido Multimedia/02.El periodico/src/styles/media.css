@@ -14,3 +14,40 @@
 */
 
 /* Estilos de reproducción de audio y vídeo */
+
+::cue{
+   background-color: rgba(0, 0, 0, 0.3);
+   text-shadow: 1px 1px 2px black;
+   color: orange;
+   font: 1.2rem sans-serif;
+   font-weight: 500;
+}
+
+::cue(v[voice = padre]){
+   font-family: Georgia, 'Times New Roman', Times, serif;
+   color: greenyellow;
+   font-size: 1.5rem;
+}
+
+::cue(v[voice = narrador]){
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+   font-size: 1.7rem;
+}
+
+::cue(v[voice = Entrenador]){
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   color: yellow;
+   font-size: 1.7rem;
+}
+
+::cue(.des){
+   font-size: 1.5rem;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   color: white;
+}
+
+::cue(.fin){
+   font-size: 1.2rem;
+   color: brown;
+   background-color: rgba(255, 255, 255, 0.541);
+}
