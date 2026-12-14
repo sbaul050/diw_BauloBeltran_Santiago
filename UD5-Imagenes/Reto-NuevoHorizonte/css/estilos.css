@@ -49,26 +49,13 @@ a {
     width: 190px;
 }
 
-body {
-    width: 90%;
-    max-width: 1200px;
-}
-
-.portada__texto {
-    width: 600px;
-}
-
-.portada {
-    height: 500px;
-    width: 700px;
-}
-
 /*=====  End of estilos generales  ======*/
 
 
 /*=============================================
 =            Estilos Cabecera            =
 =============================================*/
+
 
 .cabecera {
     background-color: rgba(255, 255, 255, 0.644);
@@ -77,34 +64,43 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+span {
+    color: var(--color-secundario);
+}
+
+.menu a::after {
+    content: "";
+    width: 0;
+    height: 3px;
+    border-radius: 20px;
+    background-color: transparent;
+}
+
+.menu a:hover::after {
+    width: 100%;
+    background-color: #ffd18a;
+    transition: all 0.5s ease-out;
 }
 
 .cabecera a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     color: var(--color-texto);
     font-size: 1.2rem;
+    font-weight: bold;
     text-decoration: none;
 }
 
-/* li a::after {
-  content: "";
-  width: 0;
-  height: 4px;
-  border-radius: 10px;
-  background-color: transparent;
-}
-
-li a:hover::after {
-  width: 100%;
-  background-color: #ffd18a;
-  transition: all 0.5s ease-out;
-} */
-
 .menu ul {
-    align-self: center;
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     list-style: none;
+    justify-content: center;
     gap: 1rem;
 }
 
@@ -112,8 +108,8 @@ li a:hover::after {
 
 
 /*=============================================
-=            Estilos Potada            =
-=============================================*/
+        =            Estilos Potada            =
+        =============================================*/
 
 .portada {
     color: var(--color-contraste);
@@ -121,16 +117,41 @@ li a:hover::after {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    min-height: 500px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.portada__contenido {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    max-width: 700px;
+}
+
+.portada hgroup {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.portada__texto {
+    max-width: 700px;
+    line-height: 1.5rem;
 }
 
 .btn {
-    color: var(--color-contraste);
+    color: var(--color-oscuro);
     background-color: var(--color-secundario);
     text-decoration: none;
     font-weight: bold;
     text-transform: uppercase;
     border-radius: 4px;
     margin-top: 10px;
+    padding: 1.5rem;
+    max-width: 350px;
 }
 
 .btn:hover {
@@ -140,6 +161,8 @@ li a:hover::after {
 
 .portada__etiqueta {
     color: var(--color-destacado);
+    font-weight: bold;
+    letter-spacing: 2px;
 }
 
 .propuestas {
@@ -168,7 +191,7 @@ li a:hover::after {
     grid-template-rows: repeat(1, auto);
 }
 
-.pie__redes a:hover{
+.pie__redes a:hover {
     color: var(--color-secundario-hover);
 }
 
@@ -190,32 +213,6 @@ li a:hover::after {
     }
 
     h3 {
-        @media (min-width: 1024px) {
-            h1 {
-                font-size: 4.5rem;
-            }
-
-            h2 {
-                font-size: 2rem;
-            }
-
-            h3 {
-                font-size: 1.3rem;
-            }
-
-            a {
-                font-size: 1rem;
-            }
-
-            body {
-                font-size: 1.1rem;
-            }
-
-            .portada {
-                font-size: 1.2rem;
-            }
-        }
-
         font-size: 1.3rem;
     }
 
@@ -229,11 +226,18 @@ li a:hover::after {
 
     .portada {
         font-size: 1.2rem;
+        min-height: 650px;
     }
 
     .menu ul {
         flex-direction: row;
     }
+
+    .cabecera {
+    flex-direction: row;
+    justify-content: space-around;
+    margin-bottom: 1.5rem;
+}
 }
 
 /*=====  End of media  ======*/
