@@ -39,6 +39,7 @@ h2 {
 
 h3 {
     font-size: 1.3rem;
+
 }
 
 a {
@@ -47,6 +48,16 @@ a {
 
 .logo>img {
     width: 190px;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    list-style: none;
+    justify-content: center;
+    gap: 1rem;
 }
 
 /*=====  End of estilos generales  ======*/
@@ -95,21 +106,12 @@ span {
     text-decoration: none;
 }
 
-.menu ul {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    list-style: none;
-    justify-content: center;
-    gap: 1rem;
-}
-
 /*=====  End of Estilos Cabecera  ======*/
 
 
 /*=============================================
         =            Estilos Potada            =
-        =============================================*/
+=============================================*/
 
 .portada {
     color: var(--color-contraste);
@@ -131,6 +133,12 @@ span {
     max-width: 700px;
 }
 
+.portada__etiqueta {
+    color: var(--color-destacado);
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
 .portada hgroup {
     display: flex;
     flex-direction: column;
@@ -150,8 +158,8 @@ span {
     text-transform: uppercase;
     border-radius: 4px;
     margin-top: 10px;
-    padding: 1.5rem;
-    max-width: 350px;
+    padding: 1rem;
+    text-align: center;
 }
 
 .btn:hover {
@@ -159,23 +167,58 @@ span {
     outline-offset: 5px;
 }
 
-.portada__etiqueta {
-    color: var(--color-destacado);
-    font-weight: bold;
-    letter-spacing: 2px;
+
+/*=====  End of Estilos Potada  ======*/
+
+
+
+/*=============================================
+=            Estilos contenedor            =
+=============================================*/
+
+.contenedor {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    padding: 1.5rem;
+    gap: 1.5rem;
+    text-align: center;
+    line-height: 1.8rem;
+    align-items: center;
 }
+
+.contenedor h2 {
+    line-height: 2.5rem;
+    color: var(--color-principal);
+}
+
+/*=====  End of Estilos contenedor  ======*/
+
+
+
+/*=============================================
+=            Estilos de propuestas            =
+=============================================*/
 
 .propuestas {
     background-color: var(--color-fondo);
+    text-align: center;
+    padding: 2.5rem 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.propuestas h2 {
+    color: var(--color-oscuro);
 }
 
 .cards {
-    background-color: var(--color-contraste);
-    border-radius: 5px;
-
     display: grid;
+    border-radius: 5px;
     grid-template-columns: repeat(1, 1fr);
     grid-template-rows: repeat(3, auto);
+    list-style: none;
     gap: 10px;
 }
 
@@ -183,19 +226,64 @@ span {
     color: var(--color-oscuro);
 }
 
+.cards__card {
+    background-color: var(--color-contraste);
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .5rem;
+}
+
+.icono {
+    font-size: 30px;
+}
+
+/*=====  End of Estilos de propuestas  ======*/
+
+
+/*=============================================
+=            Estilos del pie            =
+=============================================*/
 .pie {
     background-color: var(--color-oscuro);
     color: var(--color-contraste);
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: repeat(1, auto);
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(3, auto);
+    text-align: center;
+    gap: 10px;
+}
+
+.right {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.pie a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--color-contraste);
+    font-size: 1.2rem;
+    text-decoration: none;
 }
 
 .pie__redes a:hover {
     color: var(--color-secundario-hover);
 }
 
-/*=====  End of Estilos Potada  ======*/
+.pie__redes {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    list-style: none;
+    justify-content: center;
+    gap: 1rem;
+}
+
+/*=====  End of Estilos del pie  ======*/
 
 
 
@@ -234,10 +322,19 @@ span {
     }
 
     .cabecera {
-    flex-direction: row;
-    justify-content: space-around;
-    margin-bottom: 1.5rem;
-}
+        flex-direction: row;
+        justify-content: space-around;
+        margin-bottom: 1.5rem;
+    }
+
+    .portada__contenido {
+        align-items: start;
+    }
+
+    .cards {
+        grid-template-columns: repeat(3, 300px);
+        grid-template-rows: repeat(1, auto);
+    }
 }
 
 /*=====  End of media  ======*/
