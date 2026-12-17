@@ -1,0 +1,104 @@
+@import url("https://fonts.googleapis.com/css?family=Dosis:400,700");
+
+:root {
+  --main-letra-color: #415840;
+  --main-letra-dark-color: black;
+  --main-fondo-color: #ebe2e5;
+  --menu-fondo-color: #f3c5d9;
+  --page-fondo-color: #feffff;
+  font: 16px/1.5 "Dosis", sans-serif;
+
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+button {
+  background: none;
+  outline: none;
+  cursor: pointer;
+}
+
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+body>* {
+  padding: 20px;
+}
+
+
+/*********** cabecera **********/
+
+
+.cabecera {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .5rem;
+}
+
+.cta-contact {
+  order: 1;
+}
+
+ul {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+li:hover {
+  font-weight: bold;
+}
+
+.cta-contact {
+  border-radius: 5px;
+  border: 1px solid black;
+  padding: .5rem;
+}
+
+/********** contenido principal de la página ***********/
+
+.textoCentro {
+  color: var(--main-letra-color);
+  text-align: center;
+}
+
+.principal {
+  flex: 1;
+  background-image:
+    linear-gradient(to bottom, transparent, var(--main-fondo-color)), url(../img/fondo-300.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/******* galeria ****/
+
+
+/***** estilo de la tienda *****/
+
+/********* pie ********/
+
+
+/****** Media Queries ************/
