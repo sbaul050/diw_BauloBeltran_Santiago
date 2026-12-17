@@ -157,7 +157,6 @@ span {
     font-weight: bold;
     text-transform: uppercase;
     border-radius: 4px;
-    margin-top: 10px;
     padding: 1rem;
     text-align: center;
 }
@@ -334,6 +333,12 @@ span {
     .cards {
         grid-template-columns: repeat(3, 300px);
         grid-template-rows: repeat(1, auto);
+    }
+
+    .pie {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(1, auto);
+        padding: 2rem;
     }
 }
 
